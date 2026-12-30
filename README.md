@@ -1,6 +1,6 @@
 ![1395086217774633021](https://github.com/user-attachments/assets/6ba438de-90d6-4908-86a6-425378b0a2e9)
 
-여러 AI 모델과 GitHub, Notion을 연결해 설계, 검증, 자동화 흐름을 운영하는 작업 공간
+여러 AI 모델과 설계, 검증, 자동화 흐름을 정리하는 공간
 
 ## 자동화 구조
 

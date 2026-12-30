@@ -17,7 +17,7 @@ flowchart LR
     G --> H["Notion\n포트폴리오 일지"]
 ```
 
-## 사용 AI 및 도구
+## 사용 도구
 
 - Gemini (초안, 코드 보조, QA CI 실패 원인 분석)
 - Groq (청년 지원사업 데이터 교차 검수)

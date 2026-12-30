@@ -2,7 +2,7 @@
 
 여러 AI 모델과 GitHub, Notion을 연결해 설계, 검증, 자동화 흐름을 운영하는 작업 공간
 
-## AI 협업 및 자동화 구조
+## 자동화 구조
 
 ```mermaid
 flowchart LR

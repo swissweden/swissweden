@@ -15,4 +15,4 @@ flowchart LR
 ## 주요 링크
 
 - QA 자동화 저장소 : https://github.com/swissweden/qa-playwright-portfolio
-- AI 작업 규칙 (AGENTS.md) : https://github.com/swissweden/qa-playwright-portfolio/blob/main/AGENTS.md
+- AI 작업 규칙 (AGENTS.md) : https://github.com/swissweden/swissweden/blob/main/AGENTS.md

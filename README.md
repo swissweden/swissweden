@@ -1,6 +1,5 @@
 ![1395086217774633021](https://github.com/user-attachments/assets/6ba438de-90d6-4908-86a6-425378b0a2e9)
 
-Playwright · TypeScript 기반 QA 자동화와 AI 검증 흐름을 정리하는 공간
 
 ## AI 협업 및 검증 흐름
 

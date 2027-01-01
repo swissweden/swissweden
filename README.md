@@ -5,9 +5,8 @@
 ## 주요 링크
 
 - **포트폴리오 (Notion) :** https://existjup-qa.notion.site/AI-43d2ee71982d802c90d8d3725769ca3b
-- **Playwright QA 자동화 :** https://github.com/swissweden/qa-playwright-portfolio
-- **청년 지원사업 마감 보드 :** https://github.com/swissweden/youth-deadline-board
-- **마감 보드 사이트 :** https://swissweden.github.io/youth-deadline-board/
+- **Playwright QA 자동화 레포 :** https://github.com/swissweden/qa-playwright-portfolio
+- **청년 지원사업 마감 보드 레포 :** https://github.com/swissweden/youth-deadline-board
 - **AI 작업 규칙 :** https://github.com/swissweden/swissweden/blob/main/AGENTS.md
 
 ## 사용하는 것들

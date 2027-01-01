@@ -1,0 +1,59 @@
+name: Weekly AI Review
+
+on:
+  schedule:
+    - cron: '0 12 * * 0' # 일요일 21:00 KST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: weekly-ai-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Run unit tests
+        run: node --test scripts/weekly-review.test.mjs
+
+      - name: Run weekly review
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          GH_TOKEN: ${{ github.token }}
+          REVIEW_REPOS: swissweden/swissweden,swissweden/qa-playwright-portfolio,swissweden/youth-deadline-board
+          LOOKBACK_DAYS: '7'
+          REVIEW_OUTPUT_PATH: review-report.md
+        run: node scripts/weekly-review.mjs
+
+      - name: Create or update review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="주간 AI 정합성 리뷰"
+          num=$(gh issue list --state open --search "in:title \"$title\"" --json number,title --jq '.[] | select(.title == "주간 AI 정합성 리뷰") | .number' | head -n 1)
+
+          if [ -n "$num" ]; then
+            printf '%s\n\n실행 로그 : %s\n' "$(cat review-report.md)" "$RUN_URL" > issue-comment.md
+            gh issue comment "$num" --body-file issue-comment.md
+          else
+            printf '%s\n\n실행 로그 : %s\n' "$(cat review-report.md)" "$RUN_URL" > issue-body.md
+            gh issue create --title "$title" --body-file issue-body.md
+          fi

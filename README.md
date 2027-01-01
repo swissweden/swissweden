@@ -1,22 +1,14 @@
 ![1395086217774633021](https://github.com/user-attachments/assets/6ba438de-90d6-4908-86a6-425378b0a2e9)
 
-여러 AI 모델과 설계, 검증, 자동화 흐름을 정리하는 공간
+자동화 흐름을 정리하는 곳
 
-## 자동화 구조
+## 주요 링크
 
-```mermaid
-flowchart LR
-    A[기획 초안 작성] --> B["직접 검토\nAGENTS.md"]
-    B --> C["GitHub Actions\n테스트 수집 배포"]
-    C --> D["Gemini\n실패 원인 요약"]
-    C --> E["Groq\n이상 징후 보조 검수"]
-    C --> F["온통청년 API (예정)\n자동 수집"]
-    D --> G["OpenRouter\n주간 문서 코드 정합성 리뷰"]
-    E --> G
-    F --> G
-    G --> H["GitHub Issues\n주간 리뷰 이슈"]
-    H --> I["Notion\n포트폴리오 일지"]
-```
+- **포트폴리오 (Notion) :** https://existjup-qa.notion.site/AI-43d2ee71982d802c90d8d3725769ca3b
+- **Playwright QA 자동화 :** https://github.com/swissweden/qa-playwright-portfolio
+- **청년 지원사업 마감 보드 :** https://github.com/swissweden/youth-deadline-board
+- **마감 보드 사이트 :** https://swissweden.github.io/youth-deadline-board/
+- **AI 작업 규칙 :** https://github.com/swissweden/swissweden/blob/main/AGENTS.md
 
 ## 사용 AI 및 도구
 
@@ -35,10 +27,21 @@ flowchart LR
 **온통청년 API** (예정)  
 정책 자동 수집
 
-## 주요 링크
 
-- **포트폴리오 (Notion) :** https://existjup-qa.notion.site/AI-43d2ee71982d802c90d8d3725769ca3b
-- **Playwright QA 자동화 :** https://github.com/swissweden/qa-playwright-portfolio
-- **청년 지원사업 마감 보드 :** https://github.com/swissweden/youth-deadline-board
-- **마감 보드 사이트 :** https://swissweden.github.io/youth-deadline-board/
-- **AI 작업 규칙 :** https://github.com/swissweden/swissweden/blob/main/AGENTS.md
+## 자동화 구조
+
+```mermaid
+flowchart LR
+    A[기획 초안 작성] --> B["직접 검토\nAGENTS.md"]
+    B --> C["GitHub Actions\n테스트 수집 배포"]
+    C --> D["Gemini\n실패 원인 요약"]
+    C --> E["Groq\n이상 징후 보조 검수"]
+    C --> F["온통청년 API (예정)\n자동 수집"]
+    D --> G["OpenRouter\n주간 문서 코드 정합성 리뷰"]
+    E --> G
+    F --> G
+    G --> H["GitHub Issues\n주간 리뷰 이슈"]
+    H --> I["Notion\n포트폴리오 일지"]
+```
+
+

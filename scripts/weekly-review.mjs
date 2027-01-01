@@ -18,7 +18,7 @@ export const DEFAULT_REPOS = [
 ];
 export const GITHUB_API_URL = 'https://api.github.com';
 export const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
-export const DEFAULT_MODEL = 'google/gemma-4-26b-a4b-it:free';
+export const DEFAULT_MODEL = 'particle-ai/particle-1:free';
 export const DEFAULT_LOOKBACK_DAYS = 7;
 export const MAX_LOOKBACK_DAYS = 60;
 export const MAX_COMMITS = 15;
@@ -428,6 +428,9 @@ export function buildOpenRouterPayload(config, userPrompt) {
     ],
     temperature: 0.2,
     max_tokens: 2000,
+    // 무료 모델 상당수가 추론 모델이라 기본값으로 두면 max_tokens를 추론에 다 써서 본문이 비어 온다.
+    // 지원하는 모델에서는 추론을 끄고, 지원하지 않는 모델은 이 값을 무시한다.
+    reasoning: { enabled: false },
   };
 }
 

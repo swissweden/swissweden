@@ -206,7 +206,7 @@ test('resolveConfig : 기본 저장소 3곳, 조회 기간 7일, 환경변수 ov
   const defaults = resolveConfig({});
   assert.deepEqual(defaults.repos, DEFAULT_REPOS);
   assert.equal(defaults.lookbackDays, 7);
-  assert.equal(DEFAULT_MODEL, 'openrouter/free');
+  assert.equal(DEFAULT_MODEL, 'google/gemma-4-31b-it:free');
   assert.equal(defaults.model, DEFAULT_MODEL);
   assert.equal(defaults.dryRun, false);
   assert.equal(defaults.apiKey, '');

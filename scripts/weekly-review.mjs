@@ -18,7 +18,7 @@ export const DEFAULT_REPOS = [
 ];
 export const GITHUB_API_URL = 'https://api.github.com';
 export const OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions';
-export const DEFAULT_MODEL = 'meta-llama/llama-3.3-70b-instruct:free';
+export const DEFAULT_MODEL = 'openrouter/free';
 export const DEFAULT_LOOKBACK_DAYS = 7;
 export const MAX_LOOKBACK_DAYS = 60;
 export const MAX_COMMITS = 15;

@@ -20,14 +20,20 @@ flowchart LR
 
 ## 사용 AI 및 도구
 
-- Gemini : 초안, 코드 보조, QA CI 실패 원인 분석 (gemini-3.5-flash-lite)
-- Groq : 청년 지원사업 데이터 의미적 이상 징후 보조 검수 (openai/gpt-oss-120b)
-- OpenRouter : 주간 문서, 코드 정합성 리뷰 이슈 생성 (particle-ai/particle-1:free)
-- 피클 : 정리, 기록 보조
-- Discord Webhook : 마감 D-3 알림 자동 발송
-- 온통청년 API : 청년 정책 자동 수집 (예정)
-- LiteLLM : 통합 호출, 장애 시 전환 (보류)
-- GitHub Actions, GitHub Pages, Playwright (1.66.1), axe-core (4.14.1), TypeScript, Node.js (24), Notion
+**Gemini** (`gemini-3.5-flash-lite`)  
+코드 보조, CI 실패 요약
+
+**Groq** (`openai/gpt-oss-120b`)  
+데이터 검수
+
+**OpenRouter** (`particle-ai/particle-1:free`)  
+주간 정합성 리뷰
+
+**GitHub Actions, Pages, Discord Webhook, Notion**  
+자동화, 배포, 알림, 기록 (Node.js 24, Playwright 1.66.1, axe-core 4.14.1)
+
+**온통청년 API** (예정)  
+정책 자동 수집
 
 ## 주요 링크
 

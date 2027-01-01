@@ -10,7 +10,7 @@
 - **마감 보드 사이트 :** https://swissweden.github.io/youth-deadline-board/
 - **AI 작업 규칙 :** https://github.com/swissweden/swissweden/blob/main/AGENTS.md
 
-## 사용 AI 및 도구
+## 사용하는 것들
 
 **Gemini** (`gemini-3.5-flash-lite`)  
 코드 보조, CI 실패 요약
